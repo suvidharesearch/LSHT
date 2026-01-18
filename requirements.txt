@@ -1,0 +1,17 @@
+torch
+transformers
+datasets
+huggingface_hub
+sentencepiece
+tqdm
+rouge-score
+spacy
+pyarrow
+evaluate
+bert-score
+questeval
+alignscore
+sacrebleu
+sumy
+pandas
+wandb
